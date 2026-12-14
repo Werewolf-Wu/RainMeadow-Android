@@ -32,7 +32,7 @@
 ## 已知限制
 
 - 构建需要与设备同版本的 `libs/game/Managed/Assembly-CSharp.dll`，他人机器上的 DLL 不能直接替换。
-- `test/android-runtime/` 下的 `*Probe.cs`、`check_source.py` 是离线测试工具，不参与 DLL 编译。
+- `tools/rain-meadow/runtime/` 下的 `*Probe.cs` 是离线测试工具，不参与模组 DLL 编译。
 - 输入法（密码框 / 人数框 / 聊天）、观战触点、LAN/Steam 修复均已并入，但真机全量回归尚未覆盖所有场景。
 
 ## 自更新机制

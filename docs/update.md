@@ -15,7 +15,7 @@ Android 客户端在菜单中读取 main 分支的 `version.json`。文件可以
 
 ## 发布公告
 
-仓库内公告图可以继续使用 `assets/notice-v<公告编号>.png`。如果更新目标仍通过 `notice.targets` 直接引用仓库文件，调整文件位置时须同步维护下载地址，不要为了通过 [CI 源码检查](ci.md#github-actions) 单独搬动文件。
+仓库内公告图可以继续使用 `assets/notice-v<公告编号>.png`。如果更新目标仍通过 `notice.targets` 直接引用仓库文件，调整文件位置时须同步维护下载地址。
 
 1. 从 `main` 的正式构建发布 Release。确认完整包、校验文件和更新清单都能公开下载。
 2. 编辑 `version.json`，为公告设置新编号。需要游戏内更新按钮时，在 `notice` 中加入 `update`。例如：
@@ -85,5 +85,4 @@ Android 客户端在菜单中读取 main 分支的 `version.json`。文件可以
    会把 `releases/download` 地址改写到可用代理）。给更老版本推送时，
    要么让其走完整包，要么先让用户升级。
 
-> `dist/` 目录仅保留历史遗留文件，新版本不要再用它；源码检查对 `dist/` 的放行
-> 是过渡期的兼容手段，等历史文件清理完可一并移除。
+> `dist/` 目录仅保留历史遗留文件，新版本请使用 Release 资产。
